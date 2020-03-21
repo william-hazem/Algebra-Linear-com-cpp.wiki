@@ -1,3 +1,6 @@
+# Home
+
 Working in progress...
 
-https://github.com/Willh-AM/Algebra-Linear-com-cpp/wiki/Matrix
+##### Matrix Object: https://github.com/Willh-AM/Algebra-Linear-com-cpp/wiki/Matrix
+##### Linear Algebra fuctions: _coming soon_
