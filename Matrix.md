@@ -27,6 +27,8 @@ Mat C;
 
 * All basic operations are define.
 ### Example:
-> R = A * 2; // A now is {{2,0},{0,2}}
-> R = R / 2; // R is equal A
-> R = R - A; // R is a Null Matrix
+`R = A * 2; // A now is {{2,0},{0,2}}`
+
+`R = R / 2; // R is equal A`
+
+`R = R - A; // R is a Null Matrix`
