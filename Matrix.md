@@ -15,8 +15,8 @@ Mat C;
 - OBS: Mat is a alias for a Matrix<float>
 
 ## Public Methods
-* Sum: Sum Matrix's elements with a common Matrix.
-### Example:
+* ### Sum: Sum Matrix's elements with a common Matrix.
+* ##### Example:
 
 `Matrix<int> A = {{1,0},{0,1}}, B = {{0,0},{0,1}}, C = {3,2}, R; `
 
@@ -25,8 +25,8 @@ Mat C;
 `R = A + C; // Generate a Erro! 'Cuz, A has 2x2 dimension and C has 1x2`
 
 
-* All basic operations are define.
-### Example:
+* ### All basic operations are define.
+* ##### Example:
 `R = A * 2; // A now is {{2,0},{0,2}}`
 
 `R = R / 2; // R is equal A`
