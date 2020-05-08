@@ -27,7 +27,7 @@ Sum Matrix's elements with a common Matrix.
 `R = A + C; // Generate a Erro! 'Cuz, A has 2x2 dimension and C has 1x2`
 
 
-* ### Subtraction, Multiplication and Other.
+* ### Subtraction, Multiplication and Others.
 ##### Example:
 `R = A * 2; // A now is {{2,0},{0,2}}`
 
@@ -36,3 +36,15 @@ Sum Matrix's elements with a common Matrix.
 `R = R - A; // R is a Null Matrix`
 
 `R = A * B; // Product between Matrices`
+
+* ### Determinant Number
+##### Example:
+
+* ### Inverse Matrix
+##### Example:
+
+* ### Adjoint
+##### Example:
+
+* ### Inverse
+##### Example:
