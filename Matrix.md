@@ -1,8 +1,24 @@
 # Matrix object
 A matrix is a template class and can be integrated with a Fractions Number Class.
 
-#include <Matrix.h> // LIAL::Matrix
-'''
-A;
-'''
+You need to include **Matrix** header or **LIAL** header and call the class by LIAL::Matrix
+
 Your compile might shows for you some methods descriptions. But you can see a explain about all.
+
+Then, You might create easily a class instance.
+
+Like these, 
+Matrix<int> A;
+Matrix<float> B;
+Mat C;
+
+- OBS: Mat is a alias for a Matrix<float>
+
+## Public Methods
+- Sum: Sum Matrix's elements with a common Matrix.
+Example:
+Matrix<int> A = {{1,0},{0,1}}, B = {{0,0},{0,1}}, C = {3,2};
+A + B; // Ok
+A + C; // Generate a Erro! 'Cuz, A has 2x2 dimension and C has 1x2
+
+- All basic operations are defined
