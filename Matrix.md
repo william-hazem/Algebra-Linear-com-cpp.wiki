@@ -27,10 +27,12 @@ Sum Matrix's elements with a common Matrix.
 `R = A + C; // Generate a Erro! 'Cuz, A has 2x2 dimension and C has 1x2`
 
 
-* ### All basic operations are defined.
+* ### Subtraction, Multiplication and Other.
 ##### Example:
 `R = A * 2; // A now is {{2,0},{0,2}}`
 
 `R = R / 2; // R is equal A`
 
 `R = R - A; // R is a Null Matrix`
+
+`R = A * B; // Product between Matrices`
