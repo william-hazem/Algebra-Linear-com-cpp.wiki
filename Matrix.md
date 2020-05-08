@@ -27,7 +27,7 @@ Sum Matrix's elements with a common Matrix.
 `R = A + C; // Generate a Erro! 'Cuz, A has 2x2 dimension and C has 1x2`
 
 
-* ### All basic operations are define.
+* ### All basic operations are defined.
 ##### Example:
 `R = A * 2; // A now is {{2,0},{0,2}}`
 
